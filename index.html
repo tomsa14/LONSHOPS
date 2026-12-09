@@ -204,6 +204,16 @@ searchInput.addEventListener("input", function(){
     item.style.display = text.includes(value) ? "flex" : "none";
   });
 });
+  const video = document.getElementById("myVideo");
+
+video.muted = true;
+video.defaultMuted = true;
+
+window.addEventListener("load", function() {
+    video.play().catch(function(error) {
+        console.log("Video autoplay failed:", error);
+    });
+});
 </script>
 
 </body>
