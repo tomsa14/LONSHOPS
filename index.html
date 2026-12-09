@@ -122,18 +122,15 @@ body{background:#D3D3D3;color:#111;padding-top:120px;}
 
 
 <!-- الصورة في المنتصف -->
-<div style="text-align: center; margin-top:20px;">
-  <video
-    width="300"
-    autoplay
-    muted
-    loop
-    playsinline
-    preload="auto"
-  >
-    <source src="v.MP4" type="video/mp4">
-  </video>
-</div>
+<video id="myVideo"
+       width="300"
+       autoplay
+       muted
+       loop
+       playsinline
+       controls>
+    <source src="./v.MP4" type="video/mp4">
+</video>
 <h1 style="text-align: center; font-size: 60px;color: #000000;">COMING SOON</h1>
 
 <script>
@@ -204,14 +201,13 @@ searchInput.addEventListener("input", function(){
     item.style.display = text.includes(value) ? "flex" : "none";
   });
 });
-  const video = document.getElementById("myVideo");
+const video = document.getElementById("myVideo");
 
 video.muted = true;
-video.defaultMuted = true;
 
-window.addEventListener("load", function() {
-    video.play().catch(function(error) {
-        console.log("Video autoplay failed:", error);
+video.addEventListener("canplay", () => {
+    video.play().catch(error => {
+        console.log(error);
     });
 });
 </script>
