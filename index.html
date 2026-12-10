@@ -4,163 +4,395 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LONSHOPS</title>
-<link rel="icon" type="image/png" href="img/logo1.png" >
+<link rel="icon" type="image/png" href="img/logo1.png">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 <meta name="description"
 content="LONSHOPS دليلك للعثور على المحلات في دهوك بسهولة. اكتشف المحلات، شاهد معلوماتها ومواقعها وأرقام التواصل.">
+
 <meta property="og:title" content="LONSHOPS">
-<meta property="og:description"
-content="اعثر على محلك بسهولة">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QFTSZ3D7WG"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-QFTSZ3D7WG');
-  </script>
-  <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
-body{background:#D3D3D3;color:#111;padding-top:120px;}
+<meta property="og:description" content="اعثر على محلك بسهولة">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QFTSZ3D7WG"></script>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QFTSZ3D7WG');
+</script>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:transparent;
+    color:#111;
+    padding-top:120px;
+    overflow-x:hidden;
+}
+
+.video-background{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transform:scale(0.85);
+    filter:blur(3px) brightness(45%);
+    z-index:-1;
+}
 
 /* ===== الهيدر ===== */
+
 .header{
-  width:100%;
-  height:70px;
-  background:#555;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:0 20px;
-  color:white;
-  position:fixed;
-  top:0;
-  left:0;
-  z-index:1000;
+    width:100%;
+    height:70px;
+    background:#555;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 20px;
+    color:white;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
 }
+
 .logo img{
-  height:152px;
-  width:auto;
-  object-fit:contain;
+    height:152px;
+    width:auto;
+    object-fit:contain;
 }
-.logo{font-size:24px;font-weight:bold;}
-.wy-name{font-size:15px;font-weight:bold;}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.wy-name{
+    font-size:15px;
+    font-weight:bold;
+}
 
 /* ===== السيرج ===== */
+
 .search-section{
-  position:fixed;
-  top:70px;
-  left:0;
-  width:100%;
-  background:#666;
-  padding:10px 20px;
-  display:flex;
-  justify-content:center;
-  z-index:999;
+    position:fixed;
+    top:70px;
+    left:0;
+    width:100%;
+    background:#666;
+    padding:10px 20px;
+    display:flex;
+    justify-content:center;
+    z-index:999;
 }
+
 .search-box{
-  position:relative;
-  width:300px;
-  max-width:90%;
+    position:relative;
+    width:300px;
+    max-width:90%;
 }
+
 .search-input{
-  width:100%;
-  padding:10px 35px 10px 35px;
-  border-radius:25px;
-  border:none;
-  outline:none;
-  font-size:16px;
+    width:100%;
+    padding:10px 35px;
+    border-radius:25px;
+    border:none;
+    outline:none;
+    font-size:16px;
 }
-    
+
 .search-box i{
-  position:absolute;
-  top:50%;
-  transform:translateY(-50%);
-  font-size:18px;
-  color:#555;
-  pointer-events:none;
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:18px;
+    color:#555;
+    pointer-events:none;
 }
 
 /* الدوائر */
-.circle-section{margin-top:20px;display:flex;flex-wrap:wrap;justify-content:center;gap:30px;padding:20px;}
-.circle-item{display:flex;flex-direction:column;align-items:center;}
-.circle{width:130px;height:130px;border-radius:50%;overflow:hidden;padding:5px;background:#272626;box-shadow:0 0 15px rgba(0,0,0,0.3);transition:0.4s ease;text-decoration:none;}
-.circle img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:none;}
-.circle:hover{transform:scale(1.15);box-shadow:0 0 25px rgba(0,0,0,0.4);}
-.circle-title{margin-top:8px;font-weight:bold;text-align:center;font-size:14px;}
+
+.circle-section{
+    margin-top:20px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    padding:20px;
+}
+
+.circle-item{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.circle{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    overflow:hidden;
+    padding:5px;
+    background:#272626;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+    transition:0.4s ease;
+    text-decoration:none;
+}
+
+.circle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:50%;
+    border:none;
+}
+
+.circle:hover{
+    transform:scale(1.15);
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+}
+
+.circle-title{
+    margin-top:8px;
+    font-weight:bold;
+    text-align:center;
+    font-size:14px;
+}
 
 /* لغة */
-.language-box{position:relative; z-index:20;}
-.language-btn{width:120px;height:40px;background:#777;color:white;border:1px solid #555;cursor:pointer;}
-.language-menu{display:none;position:absolute;top:45px;left:0;background:#777;width:120px;border-radius:5px;overflow:hidden; z-index:9999;}
-.language-menu div{padding:10px;color:white;cursor:pointer;background:#272626;border-bottom:1px solid #555;transition:0.3s;}
-.language-menu div:hover{background:#999;}
+
+.language-box{
+    position:relative;
+    z-index:20;
+}
+
+.language-btn{
+    width:120px;
+    height:40px;
+    background:#777;
+    color:white;
+    border:1px solid #555;
+    cursor:pointer;
+}
+
+.language-menu{
+    display:none;
+    position:absolute;
+    top:45px;
+    left:0;
+    background:#777;
+    width:120px;
+    border-radius:5px;
+    overflow:hidden;
+    z-index:9999;
+}
+
+.language-menu div{
+    padding:10px;
+    color:white;
+    cursor:pointer;
+    background:#272626;
+    border-bottom:1px solid #555;
+    transition:0.3s;
+}
+
+.language-menu div:hover{
+    background:#999;
+}
 
 /* الصورة في المنتصف */
+
 .center-image-section{
-  display:flex;
-  justify-content:center;
-  margin:40px 0;
+    display:flex;
+    justify-content:center;
+    margin:40px 0;
 }
+
 .center-image-section img{
-  width:300px;
-  max-width:90%;
-  border-radius:15px;
-  box-shadow:0 0 20px rgba(63, 50, 50, 0.3);
-  object-fit:cover;
+    width:300px;
+    max-width:90%;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(63,50,50,0.3);
+    object-fit:cover;
+}
+
+/* COMING SOON */
+
+.coming-soon{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    font-size:40px;
+    color:#ffffff;
+    margin-top:150px;
+    text-shadow:2px 2px 10px black;
+}
+.add-shop-text{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    margin-top:20px;
+    text-shadow:2px 2px 8px black;
+}
+
+.add-shop-btn{
+    display:block;
+    width:220px;
+    margin:20px auto;
+    padding:15px;
+    background:rgba(255,255,255,0.9);
+    color:#222;
+    text-decoration:none;
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+    border-radius:30px;
+    border:2px solid white;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+    transition:0.3s;
+    position:relative;
+    z-index:2;
+}
+
+.add-shop-btn:hover{
+    background:#272626;
+    color:white;
+    transform:scale(1.08);
 }
 </style>
 </head>
+
 <body>
 
-<div class="header">
-  <div class="language-box">
-    <button class="language-btn" id="langBtn">Language ▼</button>
-    <div class="language-menu" id="langMenu">
-      <div data-lang="en">English</div>
-      <div data-lang="ar">عربي</div>
-      <div data-lang="ku">كوردي</div>
-    </div>
-  </div>
-  <div class="logo">
-    <img src="img/logo.png" alt="LONSHOPS Logo" loading="lazy">
-  </div>
-  <div class="wy-name">LONSHOPS</div>
-</div>
+<!-- الفيديو كخلفية -->
 
-
-<!-- الصورة في المنتصف -->
-<div style="text-align: center; margin-top:20px; 
-  padding: 5px;
-
-    border: 4px solid white;
-  border-width:auto;
-
-    border-radius: 25px;
-
-    background: transparent;
-
-    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
-
-    overflow: hidden;
-  ">
-  <video
-    width="300"
+<video
+    class="video-background"
+    id="myVideo"
     autoplay
     muted
     loop
     playsinline
     preload="auto"
-  >
+>
     <source src="v.MP4" type="video/mp4">
-  </video>
-</div>
-<h1 style="text-align: center; font-size: 60px;color: #000000;">COMING SOON</h1>
+</video>
 
+<!-- الهيدر -->
+
+<div class="header">
+
+    <div class="language-box">
+        <button class="language-btn" id="langBtn">
+            Language ▼
+        </button>
+
+        <div class="language-menu" id="langMenu">
+            <div data-lang="en">English</div>
+            <div data-lang="ar">عربي</div>
+            <div data-lang="ku">كوردي</div>
+        </div>
+    </div>
+
+    <div class="logo">
+        <img src="img/logo.png" alt="LONSHOPS Logo" loading="lazy">
+    </div>
+
+    <div class="wy-name">LONSHOPS</div>
+
+</div>
+
+
+<!-- COMING SOON -->
+
+
+<h1 class="coming-soon">COMING SOON</h1>
+
+<p class="add-shop-text">
+    أضف محلك من خلال هذا الزر
+</p>
+
+<a href="add-shop.html" class="add-shop-btn">
+    <i class="fas fa-store"></i>
+    أضف محلك الآن
+</a>
 <script>
+
 const translations = {
-  en:{language:"Language ▼",search:"Search...",c1:"Stationery",c2:"Barber",c3:"Dress",c4:"Shoes",c5:"Phone",c6:"Clothes",c7:"Restaurant",c8:"Cafe",c9:"Pharmacy",c10:"Car",c11:"Market",c12:"Beauty",c13:"Restaurant & CAFE",c14:"Kitchen tools",c15:"GYM"},
-  ar:{language:"اللغة ▼",search:"بحث...",c1:"قرطاسية",c2:"حلاق",c3:"فستان",c4:"أحذية",c5:"هاتف",c6:"ملابس",c7:"مطعم",c8:"كافيه",c9:"صيدلية",c10:"سيارة",c11:"سوق",c12:"محلات تجميل",c13:"مطعم وكافتيريا",c14:" أدوات المطبخ",c15:"صالة رياضية"},
-  ku:{language:"زمان ▼",search:"گەران...",c1:"لوازم نڤیسینێ", c2:"حلاق", c3:"فستان", c4:"پێلاڤ", c5:"تەلەفون", c6:"جل و بەرگ", c7:"مەطعم", c8:"کافه", c9:"دارمانخانە", c10:"ئۆتۆمبێل", c11:"بازار", c12:"جوانکاری", c13:"مەطعم وكافتيريا", c14:"أمورين متبخێ", c15:"هۆلا وەرزشێ"}
+
+en:{
+language:"Language ▼",
+search:"Search...",
+c1:"Stationery",
+c2:"Barber",
+c3:"Dress",
+c4:"Shoes",
+c5:"Phone",
+c6:"Clothes",
+c7:"Restaurant",
+c8:"Cafe",
+c9:"Pharmacy",
+c10:"Car",
+c11:"Market",
+c12:"Beauty",
+c13:"Restaurant & CAFE",
+c14:"Kitchen tools",
+c15:"GYM"
+},
+
+ar:{
+language:"اللغة ▼",
+search:"بحث...",
+c1:"قرطاسية",
+c2:"حلاق",
+c3:"فستان",
+c4:"أحذية",
+c5:"هاتف",
+c6:"ملابس",
+c7:"مطعم",
+c8:"كافيه",
+c9:"صيدلية",
+c10:"سيارة",
+c11:"سوق",
+c12:"محلات تجميل",
+c13:"مطعم وكافتيريا",
+c14:" أدوات المطبخ",
+c15:"صالة رياضية"
+},
+
+ku:{
+language:"زمان ▼",
+search:"گەران...",
+c1:"لوازم نڤیسینێ",
+c2:"حلاق",
+c3:"فستان",
+c4:"پێلاڤ",
+c5:"تەلەفون",
+c6:"جل و بەرگ",
+c7:"مەطعم",
+c8:"کافه",
+c9:"دارمانخانە",
+c10:"ئۆتۆمبێل",
+c11:"بازار",
+c12:"جوانکاری",
+c13:"مەطعم وكافتيريا",
+c14:"أمورين متبخێ",
+c15:"هۆلا وەرزشێ"
+}
+
 };
 
 const langBtn = document.getElementById("langBtn");
@@ -170,69 +402,131 @@ const searchIcon = document.getElementById("searchIcon");
 const centerImage = document.getElementById("centerImage");
 
 function setLanguage(lang){
-  localStorage.setItem("wyLang", lang);
-  langBtn.innerText = translations[lang].language;
-  searchInput.placeholder = translations[lang].search;
 
-  if(lang==="ar"||lang==="ku"){
-    document.body.dir="rtl";
-    searchIcon.style.right="10px";
-    searchIcon.style.left="auto";
-  } else {
-    document.body.dir="ltr";
-    searchIcon.style.left="10px";
-    searchIcon.style.right="auto";
-  }
+    localStorage.setItem("wyLang",lang);
 
-  document.querySelectorAll(".circle-title").forEach(title=>{
-    const key = title.getAttribute("data-key");
-    title.innerText = translations[lang][key];
-  });
+    langBtn.innerText = translations[lang].language;
+
+    if(searchInput){
+        searchInput.placeholder = translations[lang].search;
+    }
+
+    if(searchIcon){
+
+        if(lang==="ar" || lang==="ku"){
+
+            document.body.dir="rtl";
+            searchIcon.style.right="10px";
+            searchIcon.style.left="auto";
+
+        }else{
+
+            document.body.dir="ltr";
+            searchIcon.style.left="10px";
+            searchIcon.style.right="auto";
+
+        }
+
+    }else{
+
+        document.body.dir =
+        (lang==="ar" || lang==="ku") ? "rtl" : "ltr";
+
+    }
+
+    document.querySelectorAll(".circle-title").forEach(title=>{
+
+        const key = title.getAttribute("data-key");
+
+        title.innerText = translations[lang][key];
+
+    });
+
 }
 
 const savedLang = localStorage.getItem("wyLang") || "en";
+
 setLanguage(savedLang);
 
-langBtn.addEventListener("click", ()=>{
-  langMenu.style.display = (langMenu.style.display==="block") ? "none" : "block";
+langBtn.addEventListener("click",()=>{
+
+    langMenu.style.display =
+    (langMenu.style.display==="block") ? "none" : "block";
+
 });
 
 document.querySelectorAll("[data-lang]").forEach(item=>{
-  item.addEventListener("click", ()=>{
-    setLanguage(item.getAttribute("data-lang"));
-    langMenu.style.display="none";
-  });
+
+    item.addEventListener("click",()=>{
+
+        setLanguage(item.getAttribute("data-lang"));
+
+        langMenu.style.display="none";
+
+    });
+
 });
 
-// 🔥 إخفاء الصورة عند الضغط على السيرج
-searchInput.addEventListener("focus", function(){
-  centerImage.style.display = "none";
-});
 
-// ترجع إذا الحقل فاضي
-searchInput.addEventListener("blur", function(){
-  if(this.value === ""){
-    centerImage.style.display = "flex";
-  }
-});
+// إخفاء الصورة عند الضغط على السيرج
 
-// البحث حسب الاسم
-searchInput.addEventListener("input", function(){
-  const value = this.value.toLowerCase();
-  document.querySelectorAll(".circle-item").forEach(item=>{
-    const text = item.querySelector(".circle-title").innerText.toLowerCase();
-    item.style.display = text.includes(value) ? "flex" : "none";
-  });
-});
+if(searchInput && centerImage){
+
+    searchInput.addEventListener("focus",function(){
+
+        centerImage.style.display="none";
+
+    });
+
+    // ترجع إذا الحقل فاضي
+
+    searchInput.addEventListener("blur",function(){
+
+        if(this.value===""){
+
+            centerImage.style.display="flex";
+
+        }
+
+    });
+
+    // البحث حسب الاسم
+
+    searchInput.addEventListener("input",function(){
+
+        const value = this.value.toLowerCase();
+
+        document.querySelectorAll(".circle-item").forEach(item=>{
+
+            const text =
+            item.querySelector(".circle-title").innerText.toLowerCase();
+
+            item.style.display =
+            text.includes(value) ? "flex" : "none";
+
+        });
+
+    });
+
+}
+
+
+// تشغيل الفيديو تلقائياً
+
 const video = document.getElementById("myVideo");
 
 video.muted = true;
 
-video.addEventListener("canplay", () => {
-    video.play().catch(error => {
+video.addEventListener("canplay",()=>{
+
+    video.play().catch(error=>{
+
         console.log(error);
+
     });
+
 });
+
 </script>
 
 </body>
