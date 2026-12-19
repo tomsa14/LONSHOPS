@@ -142,16 +142,20 @@ button:disabled {
     font-size: 13px;
 }
 
-.home-icon {
+.close-icon {
+  position: fixed;
+  top: 20px;
+  left: 20px;
   color: #888888;
-  font-size: 22px;
+  font-size: 25px;
   text-decoration: none;
   transition: 0.3s;
+  z-index: 9999;
 }
 
-.home-icon:hover {
+.close-icon:hover {
   color: #555555;
-  transform: scale(1.1);
+  transform: scale(1.15);
 }
     
 </style>
@@ -159,9 +163,10 @@ button:disabled {
 
 <body>
 
- <a href="index.html" class="home-icon">
-  <i class="fa-solid fa-house"></i>
+<a href="index.html" class="close-icon">
+  <i class="fa-solid fa-xmark"></i>
 </a>
+    
   <div class="container">  
 <div class="title-logo">
     <img src="img/logo.png" alt="LONSHOPS">
